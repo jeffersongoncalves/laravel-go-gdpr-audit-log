@@ -2,6 +2,10 @@
 
 # Laravel Go GDPR Audit Log
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-gdpr-audit-log?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-gdpr-audit-log/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-gdpr-audit-log/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-gdpr-audit-log/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-gdpr-audit-log?style=flat-square)](LICENSE.md)
+
 GDPR audit trail (Arts. 5(2), 30 and 32) for [Laravel for Go](https://go.laravel.com): who viewed, changed, deleted or anonymized personal data. Column names only, never values; append-only and hash-chained in the [laravel-go-privacy](https://github.com/jeffersongoncalves/laravel-go-privacy) engine's `privacy_audit_logs`, so `gdpr:audit-verify` finds an entry altered, removed from the middle or inserted. The personal data is declared on [laravel-go-gdpr](https://github.com/jeffersongoncalves/laravel-go-gdpr).
 
 Go port of [jeffersongoncalves/laravel-gdpr-audit-log](https://github.com/jeffersongoncalves/laravel-gdpr-audit-log).
