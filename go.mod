@@ -47,5 +47,5 @@ require (
 require (
 	github.com/jeffersongoncalves/laravel-go-gdpr v0.1.0
 	github.com/jeffersongoncalves/laravel-go-privacy v0.1.0
-	go.laravel.com v0.2.0
+	go.laravel.com v0.3.0
 )
